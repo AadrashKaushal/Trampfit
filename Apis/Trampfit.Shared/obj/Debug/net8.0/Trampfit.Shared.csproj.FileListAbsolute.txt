@@ -1,0 +1,11 @@
+E:\Trampfit\Apis\Trampfit.Shared\bin\Debug\net8.0\Trampfit.Shared.deps.json
+E:\Trampfit\Apis\Trampfit.Shared\bin\Debug\net8.0\Trampfit.Shared.dll
+E:\Trampfit\Apis\Trampfit.Shared\bin\Debug\net8.0\Trampfit.Shared.pdb
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\Trampfit.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\Trampfit.Shared.AssemblyInfoInputs.cache
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\Trampfit.Shared.AssemblyInfo.cs
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\Trampfit.Shared.csproj.CoreCompileInputs.cache
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\Trampfit.Shared.dll
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\refint\Trampfit.Shared.dll
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\Trampfit.Shared.pdb
+E:\Trampfit\Apis\Trampfit.Shared\obj\Debug\net8.0\ref\Trampfit.Shared.dll

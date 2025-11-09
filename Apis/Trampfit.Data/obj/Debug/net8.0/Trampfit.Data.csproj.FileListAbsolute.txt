@@ -1,0 +1,14 @@
+E:\Trampfit\Apis\Trampfit.Data\bin\Debug\net8.0\Trampfit.Data.deps.json
+E:\Trampfit\Apis\Trampfit.Data\bin\Debug\net8.0\Trampfit.Data.runtimeconfig.json
+E:\Trampfit\Apis\Trampfit.Data\bin\Debug\net8.0\Trampfit.Data.dll
+E:\Trampfit\Apis\Trampfit.Data\bin\Debug\net8.0\Trampfit.Data.pdb
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.csproj.AssemblyReference.cache
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.GeneratedMSBuildEditorConfig.editorconfig
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.AssemblyInfoInputs.cache
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.AssemblyInfo.cs
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.csproj.CoreCompileInputs.cache
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.dll
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\refint\Trampfit.Data.dll
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.pdb
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\Trampfit.Data.genruntimeconfig.cache
+E:\Trampfit\Apis\Trampfit.Data\obj\Debug\net8.0\ref\Trampfit.Data.dll

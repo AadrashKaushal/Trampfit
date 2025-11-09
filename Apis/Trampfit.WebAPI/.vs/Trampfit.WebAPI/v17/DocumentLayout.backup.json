@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\repositories\\accountrepo\\accountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\repositories\\accountrepo\\iaccountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\repositories\\genericrepo\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\repositories\\genericrepo\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\context\\appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\entities\\masteramenities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\entities\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\entities\\masterstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\entities\\usermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|e:\\trampfit\\apis\\trampfit.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|e:\\trampfit\\apis\\trampfit.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478B862B-2506-421D-BA3D-03231B5D416E}|..\\Trampfit.Data\\Trampfit.Data.csproj|e:\\trampfit\\apis\\trampfit.data\\trampfit.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|e:\\trampfit\\apis\\trampfit.webapi\\trampfit.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|solutionrelative:trampfit.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|e:\\trampfit\\apis\\trampfit.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B9864542-52DE-41B4-88D3-4084C0198ACB}|Trampfit.WebAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountRepo.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\AccountRepo\\AccountRepo.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Repositories\\AccountRepo\\AccountRepo.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\AccountRepo\\AccountRepo.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Repositories\\AccountRepo\\AccountRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T16:18:48.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IAccountRepo.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\AccountRepo\\IAccountRepo.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Repositories\\AccountRepo\\IAccountRepo.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\AccountRepo\\IAccountRepo.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Repositories\\AccountRepo\\IAccountRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T16:17:51.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGenericRepo.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\GenericRepo\\IGenericRepo.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Repositories\\GenericRepo\\IGenericRepo.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\GenericRepo\\IGenericRepo.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Repositories\\GenericRepo\\IGenericRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:03:58.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\GenericRepo\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Repositories\\GenericRepo\\GenericRepo.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Repositories\\GenericRepo\\GenericRepo.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Repositories\\GenericRepo\\GenericRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:50:40.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppContext.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Context\\AppContext.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Context\\AppContext.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Context\\AppContext.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Context\\AppContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:35:48.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MasterAmenities.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\MasterAmenities.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Entities\\MasterAmenities.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\MasterAmenities.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Entities\\MasterAmenities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:47:24.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MasterStatus.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\MasterStatus.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Entities\\MasterStatus.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\MasterStatus.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Entities\\MasterStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:44:25.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\UserRoles.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Entities\\UserRoles.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\UserRoles.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Entities\\UserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:39:27.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T11:37:38.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Trampfit.Data",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Trampfit.Data.csproj",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Trampfit.Data.csproj",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Trampfit.Data.csproj*",
+              "RelativeToolTip": "..\\Trampfit.Data\\Trampfit.Data.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T13:15:17.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserMaster.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\UserMaster.cs",
+              "RelativeDocumentMoniker": "..\\Trampfit.Data\\Entities\\UserMaster.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.Data\\Entities\\UserMaster.cs",
+              "RelativeToolTip": "..\\Trampfit.Data\\Entities\\UserMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:21:20.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Trampfit.WebAPI",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\Trampfit.WebAPI.csproj",
+              "RelativeDocumentMoniker": "Trampfit.WebAPI.csproj",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\Trampfit.WebAPI.csproj",
+              "RelativeToolTip": "Trampfit.WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T12:37:15.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:02:25.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\Trampfit\\Apis\\Trampfit.WebAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T12:01:16.251Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

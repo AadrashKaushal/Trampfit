@@ -1,0 +1,17 @@
+E:\Trampfit\Apis\Trampfit.Business\bin\Debug\net8.0\Trampfit.Business.deps.json
+E:\Trampfit\Apis\Trampfit.Business\bin\Debug\net8.0\Trampfit.Business.dll
+E:\Trampfit\Apis\Trampfit.Business\bin\Debug\net8.0\Trampfit.Business.pdb
+E:\Trampfit\Apis\Trampfit.Business\bin\Debug\net8.0\Trampfit.Data.dll
+E:\Trampfit\Apis\Trampfit.Business\bin\Debug\net8.0\Trampfit.Shared.dll
+E:\Trampfit\Apis\Trampfit.Business\bin\Debug\net8.0\Trampfit.Data.pdb
+E:\Trampfit\Apis\Trampfit.Business\bin\Debug\net8.0\Trampfit.Shared.pdb
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.Business.csproj.AssemblyReference.cache
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.Business.GeneratedMSBuildEditorConfig.editorconfig
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.Business.AssemblyInfoInputs.cache
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.Business.AssemblyInfo.cs
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.Business.csproj.CoreCompileInputs.cache
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.7D7CFBC6.Up2Date
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.Business.dll
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\refint\Trampfit.Business.dll
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\Trampfit.Business.pdb
+E:\Trampfit\Apis\Trampfit.Business\obj\Debug\net8.0\ref\Trampfit.Business.dll
